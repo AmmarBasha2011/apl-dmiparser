@@ -1,0 +1,20 @@
+{
+  "name": "dmiparser",
+  "package": "dmiparser",
+  "version": "1.0.0",
+  "title": "مكتبة dmiparser للغة APL",
+  "description": "مكتبة dmiparser للغة APL. كلمات عربية للغة APL تلف حزمة dmiparser.",
+  "entry": "dmiparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dmiparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dmiparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dmiparser"
+}
